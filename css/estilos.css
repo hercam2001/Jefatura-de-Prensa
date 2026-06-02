@@ -1,0 +1,117 @@
+/* INDEX.HTML */
+
+/* NAVBAR */
+.mi-navbar {
+  background-color: #720f36; /* color de navbar*/
+}
+.navbar-brand img {
+  width: 210px;
+  height: 70px;     /* Tamaño de Logo*/ 
+}
+.body {
+  padding-top: 100px;    /* Espacio entre el navbar y el resto del contenido */
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* SIDEBAR  */
+/* Sidebar fijo en pantallas grandes */
+@media (min-width: 992px) {
+  .sidebar-fixed {
+    position: fixed;
+    top: 45px; /* Altura del navbar */
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #720f36;
+    padding-top: 50px;
+    padding: 5px;
+  }
+
+  .sidebar-fixed .sidebar-link {
+    color: #000;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+  }
+
+  .sidebar-fixed .sidebar-link:hover {
+    background-color: #be9461;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  /* ✅ Agregado: margen izquierdo al contenedor principal */
+  .container {
+    margin-left: 250px;
+  }
+}
+
+/* Colores únicos para hover */
+
+.categoria-gobierno:hover {
+  background-color: #0d6efd !important; /* Azul */
+  color: white !important;
+}
+.categoria-seguridad:hover {
+  background-color: #dc3545 !important; /* Rojo */
+  color: white !important;
+}
+.categoria-salud:hover {
+  background-color: #198754 !important; /* Verde */
+  color: white !important;
+}
+.categoria-juventud:hover {
+  background-color: #ffc107 !important; /* Amarillo */
+  color: white !important;
+}
+.categoria-juventud:hover {
+  background-color: #ffc107 !important; /* Amarillo */
+  color: white !important;
+}
+
+.texth {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.texth2 {
+  font-family: 'Montserrat', sans-serif;
+  color: black;
+}
+
+/*CUADRICULA*/  
+.img-hover-zoom {
+  transition:  transform 0.3s ease;
+}
+
+.img-hover-zoom:hover {
+  transform: scale(1.05);
+}
+
+.banner-img {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 8px 10px;
+  color: #333;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.sidebar-link:hover {
+  background-color: #e0e0e0;
+  color: #000;
+}
+
+.letras {
+  color: white;
+}
+
+

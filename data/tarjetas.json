@@ -1,0 +1,602 @@
+[
+    {
+        "boletin": "271",
+        "fecha": "2025-09-09",
+        "descripcion": "Arranca hist\u00f3rica construcci\u00f3n de destacamento de la Guardia Nacional en Tizayuca",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68c1bb8e94e8b.pdf",
+        "imagen": "img\/271.png"
+    },
+    {
+        "boletin": "270",
+        "fecha": "2025-09-03",
+        "descripcion": "Inicia obra de pavimentaci\u00f3n hidr\u00e1ulica de la calle Cuauht\u00e9moc en barrio de Cuxtitla en Tizayuca",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68c1bb1f8c1b8.pdf",
+        "imagen": "img\/270.png"
+    },
+    {
+        "boletin": "269",
+        "fecha": "2025-09-02",
+        "descripcion": "\u00a1Identidad para Todos! Tizayuca se une a la Semana del Registro Civil de Latinoam\u00e9rica y el Caribe",
+        "categoria": "Salud",
+        "url": "pdfs\/tarjeta_68b89c4538f3a.pdf",
+        "imagen": "img\/269.png"
+    },
+    {
+        "boletin": "268",
+        "fecha": "2025-09-01",
+        "descripcion": "Director Nacional de DGTI arranca ciclo escolar 2025-2026",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68b89bb071e59.pdf",
+        "imagen": "img\/268.png"
+    },
+    {
+        "boletin": "267",
+        "fecha": "2025-08-29",
+        "descripcion": "Tizayuca promueve el envejecimiento activo a trav\u00e9s de actividades para adultos mayores",
+        "categoria": "DIF",
+        "url": "pdfs\/tarjeta_68b89b3f99a83.pdf",
+        "imagen": "img\/267.png"
+    },
+    {
+        "boletin": "266",
+        "fecha": "2025-08-27",
+        "descripcion": "S\u00edndicos y regidores del Ayuntamiento de Tizayuca rendir\u00e1n Primer Informe de Actividades",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68b89aba3c03c.pdf",
+        "imagen": "img\/266.png"
+    },
+    {
+        "boletin": "265",
+        "fecha": "2025-08-26",
+        "descripcion": "Gobierno municipal de Tizayuca invita a comerciantes locales a participar en Bazar Patrio 2025\r\n",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68b89a1665226.pdf",
+        "imagen": "img\/265.png"
+    },
+    {
+        "boletin": "264",
+        "fecha": "2025-08-25",
+        "descripcion": "Tizayuca lanza convocatoria para elegir a la Embajadora Cultural de las Fiestas Patrias 2025",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68b89975d77ae.pdf",
+        "imagen": "img\/264.png"
+    },
+    {
+        "boletin": "263",
+        "fecha": "2025-08-24",
+        "descripcion": "Arranca construcci\u00f3n de pavimentaci\u00f3n hidr\u00e1ulica en fraccionamiento Haciendas de Tizayuca",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68b898d8494ef.pdf",
+        "imagen": "img\/263.png"
+    },
+    {
+        "boletin": "262",
+        "fecha": "2025-08-22",
+        "descripcion": "Avanza la construcci\u00f3n de paz con participaci\u00f3n ciudadana en Tizayuca",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae2e4b90bb9.pdf",
+        "imagen": "img\/262.png"
+    },
+    {
+        "boletin": "261",
+        "fecha": "2025-08-21",
+        "descripcion": "M\u00e1s de 15 mil metros cuadrados rehabilitados con programa municipal Bachet\u00f3n en Tizayuca",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68ae2de552e5a.pdf",
+        "imagen": "img\/261.png"
+    },
+    {
+        "boletin": "260",
+        "fecha": "2025-08-20",
+        "descripcion": "CBTIS 293 Plantel Tizayuca estar\u00e1 listo en diciembre: SICT ",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68ae2d6cded45.pdf",
+        "imagen": "img\/260.png"
+    },
+    {
+        "boletin": "259",
+        "fecha": "2025-08-19",
+        "descripcion": "Se entregan ayudas t\u00e9cnicas a personas con discapacidad, por gesti\u00f3n del SMDIF con el CRIH",
+        "categoria": "Salud",
+        "url": "pdfs\/tarjeta_68ae2d0dbc107.pdf",
+        "imagen": "img\/259.png"
+    },
+    {
+        "boletin": "258",
+        "fecha": "2025-08-19",
+        "descripcion": "CAAMTH realiz\u00f3 mantenimiento profundo de red de drenaje en colonia Rojo G\u00f3mez y CTM",
+        "categoria": "Caamth",
+        "url": "pdfs\/tarjeta_68ae2c986be6e.pdf",
+        "imagen": "img\/258.png"
+    },
+    {
+        "boletin": "257",
+        "fecha": "2025-08-18",
+        "descripcion": "Fortalecen la gobernanza metropolitana a trav\u00e9s del Primer di\u00e1logo Intermunicipal de Coordinaci\u00f3n para el Desarrollo de la Zona Norte del Valle de M\u00e9xico",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae2c20194d6.pdf",
+        "imagen": "img\/257.png"
+    },
+    {
+        "boletin": "256",
+        "fecha": "2025-08-15",
+        "descripcion": "Clausura del Curso ''Verano Divertido 2025'' del SMDIF Tizayuca: Un \u00e9xito en educaci\u00f3n y recreaci\u00f3n para ni\u00f1os y adolescentes",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68ae2b856c2c6.pdf",
+        "imagen": "img\/256.png"
+    },
+    {
+        "boletin": "255",
+        "fecha": "2025-08-14",
+        "descripcion": "Avanzan trabajos de habilitaci\u00f3n de espacios para atenci\u00f3n ciudadana de regidores en Tizayuca",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae2abb2d2b7.pdf",
+        "imagen": "img\/255.png"
+    },
+    {
+        "boletin": "254",
+        "fecha": "2025-08-14",
+        "descripcion": "Personal de PC y Bomberos de Tizayuca refuerzan capacidades en atenci\u00f3n prehospitalaria con jornada de actualizaci\u00f3n",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68ae2787bb98a.pdf",
+        "imagen": "img\/254.png"
+    },
+    {
+        "boletin": "253",
+        "fecha": "2025-08-13",
+        "descripcion": "Aprobado recinto y fecha para el Primer Informe de Gobierno de Gretchen Atilano",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae264496d35.pdf",
+        "imagen": "img\/253.png"
+    },
+    {
+        "boletin": "252",
+        "fecha": "2025-08-12",
+        "descripcion": "J\u00f3venes Servidores P\u00fablicos de Tizayuca se unen para celebrar el D\u00eda Internacional de la Juventud",
+        "categoria": "Colibr\u00ed",
+        "url": "pdfs\/tarjeta_68ae2522ea2cf.pdf",
+        "imagen": "img\/252.png"
+    },
+    {
+        "boletin": "251",
+        "fecha": "2025-08-07",
+        "descripcion": "Tizayuca avanza hacia la transparencia con el uso del Manifiesto Anticorrupci\u00f3n del Municipio",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae246110e9f.pdf",
+        "imagen": "img\/251.png"
+    },
+    {
+        "boletin": "250",
+        "fecha": "2025-08-07",
+        "descripcion": "CAAMTH refuerza infraestructura h\u00eddrica en la Planta de Tratamiento de Aguas Residuales de Fuentes de Tizayuca",
+        "categoria": "Caamth",
+        "url": "pdfs\/tarjeta_68ae21f2bbc7d.pdf",
+        "imagen": "img\/250.png"
+    },
+    {
+        "boletin": "249",
+        "fecha": "2025-08-06",
+        "descripcion": "Se avanza en la construcci\u00f3n de tres obras de alumbrado p\u00fablico para la seguridad ciudadana en Tizayuca",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68ae217a2adff.pdf",
+        "imagen": "img\/249.png"
+    },
+    {
+        "boletin": "248",
+        "fecha": "2025-08-05",
+        "descripcion": "Tizayuca refuerza la seguridad vial con nuevo convenio de colaboraci\u00f3n para aplicar operativos de alcohol\u00edmetro ",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68ae205cac886.pdf",
+        "imagen": "img\/248.png"
+    },
+    {
+        "boletin": "247",
+        "fecha": "2025-08-04",
+        "descripcion": "Bienestar en Movimiento celebrar\u00e1 su Jornada 16 en el M\u00edo Cid en Tizayuca",
+        "categoria": "Bienestar",
+        "url": "pdfs\/tarjeta_68ae1f31743e1.pdf",
+        "imagen": "img\/247.png"
+    },
+    {
+        "boletin": "246",
+        "fecha": "2025-08-03",
+        "descripcion": "Cuarta Edici\u00f3n del Festival Metsi 2025: un \u00e9xito rotundo que celebr\u00f3 el talento juvenil",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68ae1e9c2abce.pdf",
+        "imagen": "img\/246.png"
+    },
+    {
+        "boletin": "245",
+        "fecha": "2025-08-02",
+        "descripcion": "Premio Municipal de la Juventud 2025 se entregar\u00e1 durante el Festival Metsi en Tizayuca",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68ae1e3a65d58.pdf",
+        "imagen": "img\/245.png"
+    },
+    {
+        "boletin": "244",
+        "fecha": "2025-08-01",
+        "descripcion": "Mesa de Coordinaci\u00f3n Territorial para la Construcci\u00f3n de Paz Regi\u00f3n Pachuca sesiona en Tizayuca",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68ae1d7e3cc82.pdf",
+        "imagen": "img\/244.png"
+    },
+    {
+        "boletin": "243",
+        "fecha": "2025-08-01",
+        "descripcion": "\u00a1Vive la m\u00fasica y el talento local en el Festival Metsi este 2 de agosto!",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68ae1cfeda2b1.pdf",
+        "imagen": "img\/243.png"
+    },
+    {
+        "boletin": "242",
+        "fecha": "2025-07-31",
+        "descripcion": "Espacios y foros p\u00fablicos de Tizayuca, se encuentran abiertos para uso y disfrute de la ciudadan\u00eda Tizayuquense",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68acce838332c.pdf",
+        "imagen": "img\/242.png"
+    },
+    {
+        "boletin": "241",
+        "fecha": "2025-07-31",
+        "descripcion": "Festival Metsi 2025, abre espacios para j\u00f3venes emprendedores de Tizayuca",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68accdad8d67a.pdf",
+        "imagen": "img\/241.png"
+    },
+    {
+        "boletin": "240",
+        "fecha": "2025-07-30",
+        "descripcion": "Se realizan donaciones en materia de educaci\u00f3n para brindar certeza jur\u00eddica a cinco planteles escolares en Tizayuca",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68acccd53a614.pdf",
+        "imagen": "img\/240.png"
+    },
+    {
+        "boletin": "239",
+        "fecha": "2025-07-30",
+        "descripcion": "Festival Metsi 2025: Seguridad y diversi\u00f3n familiar en su cuarta edici\u00f3n en Tizayuca",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68accc22279d9.pdf",
+        "imagen": "img\/239.png"
+    },
+    {
+        "boletin": "238",
+        "fecha": "2025-07-29",
+        "descripcion": "Curso de Verano del SMDIF Tizayuca: Arte, M\u00fasica, Deportes y Diversi\u00f3n para Ni\u00f1os y Adolescentes",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68accb6471b0b.pdf",
+        "imagen": "img\/238.png"
+    },
+    {
+        "boletin": "237",
+        "fecha": "2025-07-28",
+        "descripcion": "Tizayuca fortalece su compromiso con la Salud y el Bienestar de la comunidad",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68acca6005279.pdf",
+        "imagen": "img\/237.png"
+    },
+    {
+        "boletin": "236",
+        "fecha": "2025-07-26",
+        "descripcion": "Festival Metsi: Celebrando la Juventud de Tizayuca con M\u00fasica y Emprendimiento",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68acc9beb2fb5.pdf",
+        "imagen": "img\/236.png"
+    },
+    {
+        "boletin": "235",
+        "fecha": "2025-07-25",
+        "descripcion": "Tizayuca da un paso hist\u00f3rico hacia la igualdad de g\u00e9nero con la instalaci\u00f3n del Sistema Municipal para Erradicar la Violencia contra las Mujeres y Ni\u00f1as, y para la igualdad entre mujeres y hombres\r\n",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68acc8e810b6c.pdf",
+        "imagen": "img\/235.png"
+    },
+    {
+        "boletin": "234",
+        "fecha": "2025-07-24",
+        "descripcion": "Abre en Tizayuca la primera librer\u00eda del Fondo de Cultura Econ\u00f3mica en Hidalgo",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68acc820842f2.pdf",
+        "imagen": "img\/234.png"
+    },
+    {
+        "boletin": "233",
+        "fecha": "2025-07-24",
+        "descripcion": "Tizayuca fue sede de los cuartos de final del Campeonato Nacional Pre Junior 13-14 de B\u00e9isbol de la Liga Telmex-Telcel",
+        "categoria": "Deporte",
+        "url": "pdfs\/tarjeta_68acc76ea773c.pdf",
+        "imagen": "img\/233.png"
+    },
+    {
+        "boletin": "232",
+        "fecha": "2025-07-22",
+        "descripcion": "Tizayuca da inicio al programa ''Cero Violencia en el Transporte P\u00fablico''",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68acc6d49ac45.pdf",
+        "imagen": "img\/232.png"
+    },
+    {
+        "boletin": "231",
+        "fecha": "2025-07-22",
+        "descripcion": "Resultados del Campeonato Nacional Pre Junior 13-14 de B\u00e9isbol de la Liga Telmex-Telcel - Grupo D del lunes 21 de julio",
+        "categoria": "Deporte",
+        "url": "pdfs\/tarjeta_68acc64244cf4.pdf",
+        "imagen": "img\/231.png"
+    },
+    {
+        "boletin": "230",
+        "fecha": "2025-07-21",
+        "descripcion": "Resultados del Campeonato Nacional Pre Junior 13-14 de B\u00e9isbol de la Liga Telmex-Telcel - Grupo D",
+        "categoria": "Deporte",
+        "url": "pdfs\/tarjeta_68acc5a9da234.pdf",
+        "imagen": "img\/230.png"
+    },
+    {
+        "boletin": "229",
+        "fecha": "2025-07-18",
+        "descripcion": "Tizayuca y CECATI No. 47 firman convenio para impulsar la capacitaci\u00f3n y certificaci\u00f3n profesional",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68acc3faaeae8.pdf",
+        "imagen": "img\/229.png"
+    },
+    {
+        "boletin": "228",
+        "fecha": "2025-07-15",
+        "descripcion": "Cuenta regresiva para celebrar el 15\u00b0 Festival Internacional de Poes\u00eda ''Ignacio Rodr\u00edguez Galv\u00e1n'' en Tizayuca",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68acc33e00a76.pdf",
+        "imagen": "img\/228.png"
+    },
+    {
+        "boletin": "227",
+        "fecha": "2025-07-15",
+        "descripcion": "Secretar\u00eda de Infraestructura, Comunicaciones y Transportes inicia la construcci\u00f3n de CBTIS 293 con una inversi\u00f3n de 50.2 MDP",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68acc181081b7.pdf",
+        "imagen": "img\/227.png"
+    },
+    {
+        "boletin": "226",
+        "fecha": "2025-07-14",
+        "descripcion": "Secretar\u00eda de Seguridad Ciudadana, abre sus puertas a las infancias tizayuquenses con Curso de Verano",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68acbf8083d98.pdf",
+        "imagen": "img\/226.png"
+    },
+    {
+        "boletin": "225",
+        "fecha": "2025-07-11",
+        "descripcion": "Con''Bachet\u00f3n'', se han intervenido en Tizayuca cerca de dos mil baches en casi 8 meses",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68acbd4191725.pdf",
+        "imagen": "img\/225.png"
+    },
+    {
+        "boletin": "224",
+        "fecha": "2025-07-10",
+        "descripcion": "\u00a1Celebra el Talento Joven de Tizayuca! Participa en la cuarta edici\u00f3n del Premio Municipal de la Juventud ''Mariana Bustamante''",
+        "categoria": "Juventud",
+        "url": "pdfs\/tarjeta_68acbb886a9be.pdf",
+        "imagen": "img\/224.png"
+    },
+    {
+        "boletin": "223",
+        "fecha": "2025-07-08",
+        "descripcion": "CDHEH capacita a trabajadores municipales en el tema de trato digno a personas con discapacidad",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68acb9f07871a.pdf",
+        "imagen": "img\/223.png"
+    },
+    {
+        "boletin": "222",
+        "fecha": "2025-07-08",
+        "descripcion": "Jornada 14 del Programa Municipal ''Bienestar en Movimiento'' en Huitzila",
+        "categoria": "Bienestar",
+        "url": "pdfs\/tarjeta_68acb8fac34c1.pdf",
+        "imagen": "img\/222.png"
+    },
+    {
+        "boletin": "221",
+        "fecha": "2025-07-07",
+        "descripcion": "Iniciar\u00e1 Operaciones del Centro de Bachillerato Tecnol\u00f3gico Industrial y de Servicios CBTIS 293 en Tizayuca",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68acb88b63763.pdf",
+        "imagen": "img\/221.png"
+    },
+    {
+        "boletin": "220",
+        "fecha": "2025-07-04",
+        "descripcion": "Tizayuca se prepara para recibir el Campeonato Nacional de B\u00e9isbol Liga Telmex Telcel 2025",
+        "categoria": "Deporte",
+        "url": "pdfs\/tarjeta_68acb7efcf1ab.pdf",
+        "imagen": "img\/220.png"
+    },
+    {
+        "boletin": "219",
+        "fecha": "2025-07-03",
+        "descripcion": "Tizayuca se prepara para celebrar el XV Festival Internacional de Poes\u00eda ''Ignacio Rodr\u00edguez Galv\u00e1n''",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68acb62c7c059.pdf",
+        "imagen": "img\/219.png"
+    },
+    {
+        "boletin": "218",
+        "fecha": "2025-07-03",
+        "descripcion": "Tizayuca avanza para la construcci\u00f3n de un Hospital General de Zona del IMSS: Gretchen Atilano\r\n",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68acb57b20aea.pdf",
+        "imagen": "img\/218.png"
+    },
+    {
+        "boletin": "217",
+        "fecha": "2025-07-02",
+        "descripcion": "Feria Educativa Vocacional 2025: Oportunidades para la Juventud de Tizayuca\r\n",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68acb4b9294c3.pdf",
+        "imagen": "img\/217.png"
+    },
+    {
+        "boletin": "217",
+        "fecha": "2025-07-01",
+        "descripcion": "Inicia Operativo Especial de Atenci\u00f3n a Migrantes en Tizayuca, ''Programa H\u00e9roes Paisanos''",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68acb3e78d81c.pdf",
+        "imagen": "img\/216.png"
+    },
+    {
+        "boletin": "215",
+        "fecha": "2025-06-30",
+        "descripcion": "Tizayuca arranca el mes de julio con actividades para beneficio de la comunidad ",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68a8de0d0453b.pdf",
+        "imagen": "img\/215.png"
+    },
+    {
+        "boletin": "214",
+        "fecha": "2025-06-26",
+        "descripcion": "Llega ''Cabildo Cerca de Ti'' al fraccionamiento Rancho Don Antonio",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68a8dd4929de6.pdf",
+        "imagen": "img\/214.png"
+    },
+    {
+        "boletin": "213",
+        "fecha": "2025-06-24",
+        "descripcion": "Tizayuca: La puerta al estado de Hidalgo impulsa el Emprendimiento Local",
+        "categoria": "Colibr\u00ed",
+        "url": "pdfs\/tarjeta_68a8dc6d3998c.pdf",
+        "imagen": "img\/213.png"
+    },
+    {
+        "boletin": "212",
+        "fecha": "2025-06-23",
+        "descripcion": "Tizayuca ser\u00e1 sede del arranque del Operativo Especial de Atenci\u00f3n del Programa H\u00e9roes Paisanos en Hidalgo",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68a8db99aa1d5.pdf",
+        "imagen": "img\/212.png"
+    },
+    {
+        "boletin": "211",
+        "fecha": "2025-06-19",
+        "descripcion": "Gesti\u00f3n Integral de Riesgos, Protecci\u00f3n Civil y Bomberos de Tizayuca mantiene monitoreo constante en cuerpos de agua en temporada de lluvias 2025",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68a8da8e0fcf6.pdf",
+        "imagen": "img\/211.png"
+    },
+    {
+        "boletin": "210",
+        "fecha": "2025-06-18",
+        "descripcion": "Tizayuca se une a la iniciativa nacional ''Tequios por la Paz y Contra las Adicciones''",
+        "categoria": "Ecolog\u00eda",
+        "url": "pdfs\/tarjeta_68a8d9f5efdbc.pdf",
+        "imagen": "img\/210.png"
+    },
+    {
+        "boletin": "209",
+        "fecha": "2025-06-17",
+        "descripcion": "\u00daltima semana para registrarse en el Programa Municipal ''Prosperidad Tizayuca Sostenibilidad H\u00eddrica''",
+        "categoria": "Caamth",
+        "url": "pdfs\/tarjeta_68a8d8e5053b8.pdf",
+        "imagen": "img\/209.png"
+    },
+    {
+        "boletin": "208",
+        "fecha": "2025-06-16",
+        "descripcion": "Inicia el Censo Nacional de Gobiernos Municipales y Demarcaciones Territoriales 2025 en Tizayuca",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68a8d76c5ac6e.pdf",
+        "imagen": "img\/208.png"
+    },
+    {
+        "boletin": "207",
+        "fecha": "2025-06-14",
+        "descripcion": "Tizayuca celebra la Marcha del Orgullo 2025 con alegr\u00eda y diversidad",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68a8d6b7e2556.pdf",
+        "imagen": "img\/207.png"
+    },
+    {
+        "boletin": "206",
+        "fecha": "2025-06-13",
+        "descripcion": "Tizayuca se prepara para recibir el proyecto del nuevo Tren M\u00e9xico-Pachuca",
+        "categoria": "Infra",
+        "url": "pdfs\/tarjeta_68a8d54fdb812.pdf",
+        "imagen": "img\/206.png"
+    },
+    {
+        "boletin": "205",
+        "fecha": "2025-06-12",
+        "descripcion": "Foro ''Cada d\u00eda es una nueva oportunidad'' promueve la salud mental entre servidores p\u00fablicos de Tizayuca ",
+        "categoria": "Gobierno",
+        "url": "pdfs\/tarjeta_68a8d48a6996e.pdf",
+        "imagen": "img\/205.png"
+    },
+    {
+        "boletin": "204",
+        "fecha": "2025-06-11",
+        "descripcion": "Tizayuca se prepara para la Marcha del Orgullo 2025: un llamado a la inclusi\u00f3n y la visibilidad",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68a8d195522ce.pdf",
+        "imagen": "img\/204.png"
+    },
+    {
+        "boletin": "203",
+        "fecha": "2025-06-10",
+        "descripcion": "Tizayuca se suma a convocatoria del Premio Nacional medalla al M\u00e9rito en Artes, Cultura y Literatura ''Al\u00ed Chumacero 2025''",
+        "categoria": "Cultura",
+        "url": "pdfs\/tarjeta_68a8d0e740e29.pdf",
+        "imagen": "img\/203.png"
+    },
+    {
+        "boletin": "202",
+        "fecha": "2025-06-09",
+        "descripcion": "Jornada de Mastograf\u00edas gratuitas: un compromiso por la salud de las tizayuquenses",
+        "categoria": "Salud",
+        "url": "pdfs\/tarjeta_68a8d039ef2ca.pdf",
+        "imagen": "img\/202.png"
+    },
+    {
+        "boletin": "201",
+        "fecha": "2025-06-06",
+        "descripcion": "Tizayuca preparado para contingencias con 7 refugios temporales disponibles, asegura Protecci\u00f3n Civil",
+        "categoria": "Seguridad",
+        "url": "pdfs\/tarjeta_68a8cfb961404.pdf",
+        "imagen": "img\/201.png"
+    },
+    {
+        "boletin": "200",
+        "fecha": "2025-06-05",
+        "descripcion": "Este viernes 6 de junio, ''Bienestar en Movimiento'' llega al fraccionamiento H\u00e9roes de Tizayuca",
+        "categoria": "Bienestar",
+        "url": "pdfs\/tarjeta_68a8ced830cff.pdf",
+        "imagen": "img\/200.png"
+    },
+    {
+        "boletin": "199",
+        "fecha": "2025-06-04",
+        "descripcion": "''Escuela Solidaria y Abierta'', proyecto que respalda una educaci\u00f3n de calidad en Tizayuca",
+        "categoria": "Educacion",
+        "url": "pdfs\/tarjeta_68a8ce56b3808.pdf",
+        "imagen": "img\/199.png"
+    },
+    {
+        "boletin": "198",
+        "fecha": "2025-06-03",
+        "descripcion": "M\u00e1s de 20 mil toneladas de basura han sido retiradas de calles y espacios p\u00fablicos en Tizayuca para prevenir inundaciones en temporada de lluvias",
+        "categoria": "Ecolog\u00eda",
+        "url": "pdfs\/tarjeta_68a8cdcbc03aa.pdf",
+        "imagen": "img\/198.png"
+    },
+    {
+        "boletin": "197",
+        "fecha": "2025-06-02",
+        "descripcion": "CAAMTH abre la Segunda Convocatoria del Programa ''Prosperidad Tizayuca Sostenibilidad H\u00eddrica''",
+        "categoria": "Caamth",
+        "url": "pdfs\/tarjeta_68a8cd071f1b0.pdf",
+        "imagen": "img\/197.png"
+    }
+]

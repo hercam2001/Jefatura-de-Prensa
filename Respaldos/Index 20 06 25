@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Síntesis Informativa Local</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+
+<body class="body texth" background="img/fondo04.png">
+
+
+                    <!-- NAVBAR -->
+
+<div class="content">
+  <nav class="navbar navbar-expand-lg navbar-dark mi-navbar fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand " href="#">
+        <img src="img/unidad03.png" alt="Logo" style="width: 300px; height: 70px;">
+      </a>
+      <!-- Botón hamburguesa -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+              aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Botón que abre el sidebar en móvil -->
+      <button class="btn btn-light d-lg-none me-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarOffcanvas" aria-controls="sidebarOffcanvas">
+        <i class="bi bi-list"></i>
+      </button>
+      <!-- SearchBar -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <form class="d-flex ms-auto" role="search" onsubmit="return false;">
+          <input class="form-control me-2" type="search" placeholder="Fecha ó Palabra Clave..." aria-label="Buscar" id="searchInput">
+          <button class="btn btn-light" type="button" id="searchBtn"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</div>
+  
+
+
+                    <!-- SIDEBAR MÓVIL -->
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="sidebarOffcanvas" aria-labelledby="sidebarOffcanvasLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="sidebarOffcanvasLabel">Menú</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item"><a href="#" class="sidebar-link">Inicio</a></li>  
+      <!-- Botón colapsable para categorías -->
+      <li class="list-group-item">
+        <button class="btn btn-link sidebar-link" data-bs-toggle="collapse" data-bs-target="#categoriasCollapseMobile">
+          Categorías
+        </button>
+        <ul class="collapse ps-3" id="categoriasCollapseMobile">
+          <li><a href="#gobierno" class="sidebar-link categoria-gobierno" data-categoria="Gobierno">Gobierno</a></li>
+          <li><a href="#seguridad" class="sidebar-link categoria-seguridad" data-categoria="Seguridad">Seguridad</a></li>
+          <li><a href="#salud" class="sidebar-link categoria-salud" data-categoria="Salud">Salud</a></li>
+          <li><a href="#educacion" class="sidebar-link categoria-educacion" data-categoria="Educacion">Educación</a></li>
+        </ul>
+      </li>
+      <li class="list-group-item"><a href="#contactos" class="sidebar-link">Contactos</a></li>
+    </ul>
+  </div>
+</div>
+
+
+                    <!-- SIDEBAR PC -->
+
+<div class="container-fluid mt-8 pt-3">
+  <div class="row">
+
+    <!-- SIDEBAR PC (columna izquierda) -->
+    <div class="col-lg-3 d-none d-lg-block">
+      <div class="sidebar-fixed">
+      <div class="sidebar-fixed d-none d-lg-block">
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item"><a href="#" class="sidebar-link">Inicio</a></li>
+    <li class="list-group-item"><a href="presidencia.php" class="sidebar-link">Presidencia</a></li>
+    <!-- Botón colapsable para categorías -->
+    <li class="list-group-item">
+      <button class="btn btn-link sidebar-link" data-bs-toggle="collapse" data-bs-target="#categoriasCollapsePC">
+        Categorías
+      </button>
+      <ul class="collapse ps-3" id="categoriasCollapsePC">
+        <li><a href="#gobierno" class="sidebar-link categoria-gobierno" data-categoria="Gobierno">Gobierno</a></li>
+        <li><a href="#seguridad" class="sidebar-link categoria-seguridad" data-categoria="Seguridad">Seguridad</a></li>
+        <li><a href="#salud" class="sidebar-link categoria-salud" data-categoria="Salud">Salud</a></li>
+        <li><a href="#educacion" class="sidebar-link categoria-educacion" data-categoria="Educacion">Educación</a></li>
+        <li class="list-group-item">
+          <a href="#" id="mostrar-todo" class="sidebar-link">Mostrar todo</a>
+        </li>
+      </ul>
+    </li>
+    <li class="list-group-item"><a href="Contactos.php" class="sidebar-link">Contactos</a></li>
+  </ul>
+  <img src="img/logoblanco05.png" style="padding-left: 30px; padding-top: 40px"; alt="Logo" width="210" height="280">
+</div>
+      </div>
+    </div>
+
+
+                                <!-- CONTENIDO PRINCIPAL (columna derecha) -->
+
+                                <!--CARRUSEL-->
+
+<div class="col-lg-9 px-4">
+<div id="bannerCarousel" class="carousel slide mt-2" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <?php
+    $banners = [];
+    if (file_exists('data/banners.json')) {
+      $banners = json_decode(file_get_contents('data/banners.json'), true);
+    }
+
+    if (!empty($banners)) {
+      foreach ($banners as $i => $banner) {
+        $active = ($i === 0) ? 'active' : '';
+        $imagen = htmlspecialchars($banner['imagen']);
+        $url = !empty($banner['url']) ? htmlspecialchars($banner['url']) : '#';
+
+        echo '
+        <div class="carousel-item ' . $active . '">
+          <a href="' . $url . '" target="_blank">
+            <img src="' . $imagen . '" class="d-block w-100 rounded shadow" alt="Slide ' . ($i + 1) . '">
+          </a>
+        </div>';
+      }
+    } else {
+      echo '
+      <div class="carousel-item active">
+        <img src="img/default.png" class="d-block w-100 rounded shadow" alt="Slide default">
+      </div>';
+    }
+    ?>
+  </div>
+
+  <!-- Botones de control -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+
+    <br>
+
+<?php
+$info = [
+  "titulo" => "Síntesis Informativa",
+  "ciudad" => "TIZAYUCA",
+  "subtitulo" => "Ponte al día."
+];
+if (file_exists('data/titulo.json')) {
+  $info = json_decode(file_get_contents('data/titulo.json'), true);
+}
+?>
+
+<div class="text-center mb-3">
+  <h2><?= htmlspecialchars($info['titulo']) ?> <i><?= htmlspecialchars($info['ciudad']) ?></i></h2>
+  <p class="text-muted"><strong><i><?= htmlspecialchars($info['subtitulo']) ?></i></strong></p>
+</div>
+
+
+    <hr>
+
+                        <!--- CUADRICULA --> 
+
+  <div class="container my-4">
+    <div class="row">
+      <div class="col-12 col-md-4 mb-3">
+        <a href="presidencia.php" tarjet="_blank">
+          <img src="img/Cuadro01.png" alt="Imagen1"
+          class="img-fluid rounded w-100 img-hover-zoom"
+          style="max-width: 500px; aspect_ratio: 1 / 1; object-fit: cover;">
+        </a>
+      </div>
+      <div class="col-12 col-md-4 mb-3">
+        <a href="" tarjet="_blank">
+          <img src="img/Cuadro02.png" alt="Imagen1"
+          class="img-fluid rounded w-100 img-hover-zoom"
+          style="max-width: 500px; aspect_ratio: 1 / 1; object-fit: cover;">
+        </a>
+      </div>
+      <div class="col-12 col-md-4 mb-3">
+        <a href="contacto.php" tarjet="_blank">
+          <img src="img/Cuadro03.png" alt="Imagen1"
+          class="img-fluid rounded w-100 img-hover-zoom"
+          style="max-width: 500px; aspect_ratio: 1 / 1; object-fit: cover;">
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+<h3>ENTERATE DE LO MÁS RECIENTE</h3>
+<p class="text-muted"><strong><i>Boletines</i></strong></p>
+
+                        <!-- TARJETAS -->
+
+    <div class="container mt-5">
+      <div class="row">
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Gobierno">
+          <div class="card h-100 shadow">
+            <img src="img/17901.png" class="card-img-top" alt="Noticia Gobierno">
+            <div class="card-body">
+              <h5 class="card-title">13 de mayo 2025</h5>
+              <p class="card-text">Gobierno Municipal de Tizayuca activa su Programa Especial de Protección Civil para afrontar la temporada de lluvias 2025</p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Gobierno</span>
+              <a href="https://docs.google.com/document/d/1qCWkMVKznKTxCz4DJjgAOVzrcPtaj_X5/edit?tab=t.0" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Educacion">
+          <div class="card h-100 shadow">
+            <img src="img/17801.png" class="card-img-top" alt="Noticia Salud">
+            <div class="card-body">
+              <h5 class="card-title">12 de mayo 2025</h5>
+              <p class="card-text">CONAFE y Municipio de Tizayuca firman convenio para fortalecer educación inicial</p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Educación</span>
+              <a href="https://docs.google.com/document/d/1Q_rHNffJ5KXKithhiLqhATPqyPziDSCD/edit?usp=drive_link" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Salud">
+          <div class="card h-100 shadow">
+            <img src="img/17701.png" class="card-img-top" alt="Noticia Cultura">
+            <div class="card-body">
+              <h5 class="card-title">10 de mayo 2025</h5>
+              <p class="card-text">Tizayuca celebra a más de dos mil 500 madres con un emotivo festejo en el Complejo Colibrí</p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Salud</span>
+              <a href="https://docs.google.com/document/d/1WCRxhuyDWQUF_2fS0rheVR_N9bpzrRVM/edit?usp=drive_link" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 4 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Seguridad">
+          <div class="card h-100 shadow">
+            <img src="img/17301.png" class="card-img-top" alt="Noticia Gobierno">
+            <div class="card-body">
+              <h5 class="card-title">6 de mayo 2025</h5>
+              <p class="card-text">Tizayuca invierte y fortalece a la Secretaría de Seguridad Ciudadana: Gretchen Atilano </p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Seguridad</span>
+              <a href="https://docs.google.com/document/d/1GLK_DrymsyrEIfmpHIdgb_QiXiUOqUPC/edit?usp=drive_link&ouid=108749369019990262363&rtpof=true&sd=true" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 5 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Salud">
+          <div class="card h-100 shadow">
+            <img src="img/17001.png" class="card-img-top" alt="Noticia Salud">
+            <div class="card-body">
+              <h5 class="card-title">2 de mayo 2025</h5>
+              <p class="card-text">Tizayuca finalizó abril con actividades para las infancias en distintas áreas</p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Salud</span>
+              <a href="https://docs.google.com/document/d/1JDuTOQRe1DacF5xCMVJ5X7T50HbTpAWr/edit?tab=t.0" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <!-- Tarjeta 6 -->
+        <div class="col-md-4 mb-4 tarjeta" data-categoria="Gobierno">
+          <div class="card h-100 shadow">
+            <img src="img/utvam.png" class="card-img-top" alt="Noticia Cultura">
+            <div class="card-body">
+              <h5 class="card-title">18 de marzo 2025</h5>
+              <p class="card-text">La Secretaría de Desarrollo Económico de Tizayuca apoya al comercio local con espacios más seguros y saludables</p>
+            </div>
+            <div class="card-footer text-muted">
+              <span class="badge categoria">Gobierno</span>
+              <a href="https://docs.google.com/document/d/1YJIIx_iJxL1uiYS5zZwcsWvAP8SLxXhb/edit?usp=sharing&ouid=108749369019990262363&rtpof=true&sd=true" target="_blank" class="btn btn-outline-primary">Ver PDF</a>
+            </div>
+          </div>
+        </div>
+        <div id="noResultsMessage" class="text-center text-danger mt-3" style="display: none; font-size: 1.25rem;">
+          <i class="bi bi-search" style="position: relative; margin-right: 5px;"></i>
+          <i class="bi bi-x-lg" style="position: relative; left: -18px; color: red; font-weight: bold;"></i>
+          No se encontraron coincidencias.
+        </div>
+      </div>
+    </div>
+
+    <br>
+  </div> 
+
+
+                      <!-- FOOTER -->
+
+  <footer class="text-white text-center py-3 mt-2" style="background-color: #251125;">
+    <p class="mb-0">© 2025 Gobierno Municipal de Tizayuca - Comunicación Social</p>
+
+    <br>
+
+    <img src="img/logoblanco02.png" height="150px">
+
+    <br>
+    <br>
+
+<div class="container">
+  <div class="row text-end"> <!-- Alinea el contenido a la derecha -->
+    <div class="col">
+      <div class="d-flex justify-content-end align-items-center">
+      </div>
+    </div>
+    <div class="col">
+      <div class="d-flex justify-content-end align-items-center">
+        <span class="me-2">Tizayuca Ciudad Próspera</span> <!-- Separación mayor -->
+        <a href="https://www.facebook.com/GobiernoDeTizayuca?locale=es_LA">
+          <img src="img/fb.png" height="60px">
+        </a>  
+      </div>
+    </div>
+    <div class="col">
+      <div class="d-flex justify-content-end align-items-center">
+        <span class="me-2">Gretchen Atilano</span>
+        <a href="https://www.facebook.com/profile.php?id=61560309368199&locale=es_LA">
+          <img src="img/fb.png" height="60px">
+        </a> 
+      </div>
+    </div>
+  </div>
+</div>
+  </footer>
+
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+                      <!-- JavaScript -->  
+
+<script>
+  // ------------------------------ BUSCADOR ------------------------------
+  const searchInput = document.getElementById("searchInput");
+  const searchBtn = document.getElementById("searchBtn");
+  const noResultsMessage = document.getElementById("noResultsMessage");
+
+  function searchCards() {
+    const searchValue = searchInput.value.toLowerCase();
+    const cards = document.querySelectorAll(".card");
+    let found = false;
+
+    cards.forEach(card => {
+      const text = card.innerText.toLowerCase();
+      const cardContainer = card.closest(".col-md-4");
+
+      if (text.includes(searchValue)) {
+        cardContainer.style.display = "block";
+        found = true;
+      } else {
+        cardContainer.style.display = "none";
+      }
+    });
+
+    noResultsMessage.style.display = (!found && searchValue !== "") ? "block" : "none";
+
+    if (searchValue === "") {
+      cards.forEach(card => {
+        const cardContainer = card.closest(".col-md-4");
+        cardContainer.style.display = "block";
+      });
+      noResultsMessage.style.display = "none";
+    }
+  }
+
+  searchBtn.addEventListener("click", searchCards);
+  searchInput.addEventListener("input", searchCards);
+</script>
+
+
+
+<script>
+  // ------------------------------ COLORES DE CATEGORÍA ------------------------------
+  document.addEventListener("DOMContentLoaded", function () {
+    const categorias = {
+      "Gobierno": "bg-primary",
+      "Seguridad": "bg-danger",
+      "Salud": "bg-success",
+      "Educación": "bg-warning text-dark",
+      "Economía": "bg-economia",
+      "Cultura": "bg-cultura"
+    };
+
+    document.querySelectorAll(".badge.categoria").forEach(function (badge) {
+      const nombre = badge.textContent.trim();
+      const clase = categorias[nombre];
+      if (clase) {
+        badge.classList.add(...clase.split(" "));
+      }
+    });
+  });
+</script>
+
+
+<script>
+  // ------------------------------ FILTRO POR CATEGORÍA ------------------------------
+  document.addEventListener('DOMContentLoaded', function () {
+    const tarjetas = document.querySelectorAll('.tarjeta');
+
+    // Mostrar todas las tarjetas
+    document.getElementById('mostrar-todo').addEventListener('click', function (e) {
+      e.preventDefault();
+      tarjetas.forEach(tarjeta => {
+        tarjeta.style.display = 'block';
+      });
+    });
+
+    // Solo escuchar clics en los enlaces del sidebar
+    const enlacesSidebar = document.querySelectorAll('.sidebar-link[data-categoria]');
+
+    enlacesSidebar.forEach(enlace => {
+      enlace.addEventListener('click', function (e) {
+        e.preventDefault();
+        const categoriaSeleccionada = this.getAttribute('data-categoria');
+
+        tarjetas.forEach(tarjeta => {
+          const categoriaTarjeta = tarjeta.getAttribute('data-categoria');
+
+          tarjeta.style.display = (categoriaTarjeta === categoriaSeleccionada) ? 'block' : 'none';
+        });
+      });
+    });
+  });
+</script>
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

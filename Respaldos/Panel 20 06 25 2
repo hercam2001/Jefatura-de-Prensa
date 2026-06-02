@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel Administrativo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <div class="container py-5">
+    <h1 class="mb-4 text-center" style="color: #720f36;">PANEL ADMINISTRATIVO</h1>
+    <h3 class="mb-4 text-center" style="color: #720f36;">Unidad de Comunicación Social</h3>
+    <div class="text-center">
+      <img src="img/LogoGuinda.png" class="img-fluid" alt="Logo" style="height: 150px;">
+      <br>
+      <h6 class="mb-4 text-center" style="color: #720f36;">SÍNTESIS INFORMATIVA TIZAYUCA</h6>
+      <hr>
+    </div>
+
+<div class="alert" style="background-color: #720f36;">
+  <p style="color: #ffffff;"><strong>¡Paso 1!</strong> Imagen 4000x2250px</p>
+</div>
+
+
+    <!-- PANEL DEL CARRUSEL -->
+<div class="card mb-4">
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <strong>CARRUSEL</strong>
+    <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#formCarrusel">
+      Agregar Slide
+    </button>
+  </div>
+  <div class="collapse" id="formCarrusel">
+    <div class="card-body">
+      <form action="subir_banner.php" method="POST" enctype="multipart/form-data" class="row g-3">
+        <div class="col-md-8">
+          <label class="form-label">Imagen del Slide</label>
+          <input class="form-control" type="file" name="banner" accept="image/*" required>
+        </div>
+        <div class="col-md-8">
+          <label class="form-label">URL al hacer clic (opcional)</label>
+          <input type="url" class="form-control" name="url" placeholder="https://tusitio.com/seccion">
+        </div>
+        <div class="col-md-4 align-self-end text-end">
+          <button class="btn btn-success mt-3" type="submit">Subir</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lista de Slides ya agregados -->
+  <ul class="list-group list-group-flush" id="listaSlides">
+  <?php
+  $banners = [];
+  if (file_exists('data/banners.json')) {
+    $banners = json_decode(file_get_contents('data/banners.json'), true);
+  }
+  foreach ($banners as $i => $banner) {
+    echo '
+    <li class="list-group-item d-flex justify-content-between align-items-center" data-index="' . $i . '">
+      <div class="d-flex align-items-center gap-3">
+        <img src="' . $banner['imagen'] . '" alt="Banner" width="120" class="img-thumbnail">
+        <a href="' . htmlspecialchars($banner['url']) . '" target="_blank" class="text-decoration-none text-muted small">' . $banner['url'] . '</a>
+      </div>
+      <form action="eliminar_banner.php" method="POST" onsubmit="return confirm(\'¿Eliminar este slide?\');">
+        <input type="hidden" name="indice" value="' . $i . '">
+        <button type="submit" class="btn btn-danger btn-sm">Eliminar</button>
+      </form>
+    </li>';
+  }
+  ?>
+</ul>
+</div>
+<hr>
+</div>
+
+  <div class="container py-5">  <!--CONTENEDOR-->
+
+                  <!-- PANEL DE TEXTO BAJO EL CARRUSEL -->
+
+<div class="alert" style="background-color: #720f36;">
+  <p style="color: #ffffff;"><strong>¡Paso 2! </strong>Texto Inferior</p>
+</div>
+
+<div class="card mb-4">
+  <div class="card-header">
+    <strong>TEXTO INFERIOR</strong>
+  </div>
+  <div class="card-body">
+    <?php
+      $info = [
+        "titulo" => "Síntesis Informativa",
+        "ciudad" => "TIZAYUCA",
+        "subtitulo" => "Ponte al día."
+      ];
+      if (file_exists('data/titulo.json')) {
+        $info = json_decode(file_get_contents('data/titulo.json'), true);
+      }
+    ?>
+    <form action="guardar_titulo.php" method="POST" class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Título Principal</label>
+        <input type="text" name="titulo" class="form-control" value="<?= htmlspecialchars($info['titulo']) ?>" required>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Nombre de la Ciudad</label>
+        <input type="text" name="ciudad" class="form-control" value="<?= htmlspecialchars($info['ciudad']) ?>" required>
+      </div>
+      <div class="col-md-12">
+        <label class="form-label">Subtítulo / Mensaje</label>
+        <input type="text" name="subtitulo" class="form-control" value="<?= htmlspecialchars($info['subtitulo']) ?>" required>
+      </div>
+      <div class="col-md-12 text-end">
+        <button type="submit" class="btn btn-success">Guardar Cambios</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<hr>
+
+                  <!--PANEL CUADRICULA-->
+
+<div class="alert" style="background-color: #720f36;">
+  <p style="color: #ffffff;"><strong>¡Paso 3!</strong> Imagen 800x800px</p>
+</div>
+
+<?php if (isset($_GET['cuadro_actualizado'])): ?>
+  <div class="alert alert-success">Cuadro actualizado correctamente.</div>
+<?php endif; ?>
+
+
+<div class="card mb-4">
+  <div class="card-header">
+    <strong>GRID</strong>
+  </div>
+
+  <ul class="list-group list-group-flush">
+    <?php
+    $cuadros = [];
+    if (file_exists('data/cuadricula.json')) {
+      $cuadros = json_decode(file_get_contents('data/cuadricula.json'), true);
+    }
+
+    foreach ($cuadros as $i => $cuadro) {
+      echo '
+      <li class="list-group-item">
+        <form action="modificar_cuadro.php" method="POST" enctype="multipart/form-data" class="row align-items-center g-2">
+          <div class="col-md-2">
+            <img src="' . $cuadro['imagen'] . '" class="img-thumbnail" width="100">
+          </div>
+          <div class="col-md-4">
+            <input type="file" name="imagen" class="form-control" accept="image/*">
+          </div>
+          <div class="col-md-4">
+             <input type="text" class="form-control" name="url" placeholder="https://tusitio.com/seccion o pagina.php">
+
+          </div>
+          <div class="col-md-2">
+            <input type="hidden" name="indice" value="' . $i . '">
+            <button type="submit" class="btn btn-warning">Modificar</button>
+          </div>
+        </form>
+      </li>';
+    }
+    ?>
+  </ul>
+</div>
+  </div>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!--SCRIPT ARRASTRAR BANNERS DE ORDEN-->
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+<script>
+  const lista = document.getElementById('listaSlides');
+
+  new Sortable(lista, {
+    animation: 150,
+    onEnd: function () {
+      const orden = [...lista.children].map(item => item.dataset.index);
+
+      // Enviar nuevo orden al servidor
+      fetch('reordenar_banners.php', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({nuevoOrden: orden})
+      })
+      .then(res => res.json())
+      .then(data => {
+        if (data.success) {
+          console.log('Orden actualizado');
+        } else {
+          alert('Error al actualizar orden');
+        }
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
